@@ -2,7 +2,7 @@
 
 ![Hanoman Logos](https://user-images.githubusercontent.com/44236850/116788543-5f160780-aad4-11eb-8aec-4b6a9283807d.png)
 
-Hanoman is project an antivirus engine designed for detecting polymorphic virus and disinfecting it.
+Hanoman is an GUI antivirus engine singature based. The signatures that the Hanoman uses come from VirusShare
 
 ### Features
 * GUI scanner
