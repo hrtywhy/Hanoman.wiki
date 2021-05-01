@@ -4,13 +4,17 @@
 
 Hanoman is an GUI antivirus engine singature based. The signatures that the Hanoman uses come from VirusShare
 
-### Features
-* GUI scanner
-* Milter interface for sendmail **_(soon)_**
-* Advanced database updater with support for scripted updates and digital signatures **_(soon)_**
-* Virus database updated multiple times per day **_(soon)_**
-* Built-in support for all standard mail file formats **_(soon)_**
-* Built-in support for various archive formats, including Zip, RAR, Dmg, Tar, Gzip, Bzip2, OLE2, Cabinet, CHM, BinHex, SIS and others **_(soon)_**
+### Features & To Do
+- [x] GUI scanner
+- [x] Directory Scan
+- [x] Full Scan
+- [x] Quarantine
+- [ ] Advanced database update with support for scripted updates and digital signatures
+- [ ] Virus database updated multiple times per day
+- [ ] Built-in support for all standard mail file formats
+- [ ] Built-in support for various archive formats, including Zip, RAR, 7zip, Gzip,  and others
+
+
 
 
 
